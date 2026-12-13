@@ -1,0 +1,6 @@
+{
+  "inputs.csv": "0d8c6b0c9dcf7baf75df133e4fce0c5003e88765bdf85e8017967397ee77dc1c",
+  "predictions.csv": "7503fcca09c495b96ac69575559f0568f46dc5d258759b0474da0fc18231f4db",
+  "protocol.json": "53abb601b0dd9be811cba6fd26249bd50005be6d9ce89855ff6fdf8b0b53784e",
+  "receiver_models.joblib": "72144f7f341e69981973651a87425fedbd6cd0b62fbb9c4555ec4f01994e6d96"
+}
