@@ -1060,3 +1060,5 @@ I would define a useful minimum change in error or ranking before looking at res
 | Cell 63 reports a numerical difference | Compare data counts, package versions, preprocessing, fixed seeds and the eight printed reference values. A valid ZIP only verifies that the files were packaged successfully. |
 
 [Back to the project story](#project-story) · [Jump to the cell guide](#cell-guide) · [Review the formula sheet](#formula-sheet)
+
+file:///C:/Users/Bits%20solution/Desktop/nfl/Gauntlet_study.html
