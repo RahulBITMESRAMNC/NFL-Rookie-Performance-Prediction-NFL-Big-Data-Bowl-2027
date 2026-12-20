@@ -1,0 +1,56 @@
+{
+  "train": [
+    2023,
+    2024
+  ],
+  "holdout": 2025,
+  "features": {
+    "Traditional": [
+      "combine_height",
+      "combine_weight",
+      "forty",
+      "ten_yd_split",
+      "vertical",
+      "broad_jump"
+    ],
+    "Base + both": [
+      "combine_height",
+      "combine_weight",
+      "forty",
+      "ten_yd_split",
+      "vertical",
+      "broad_jump",
+      "primary_forward_speed",
+      "mean_abs_heading"
+    ],
+    "Base + heading": [
+      "combine_height",
+      "combine_weight",
+      "forty",
+      "ten_yd_split",
+      "vertical",
+      "broad_jump",
+      "mean_abs_heading"
+    ]
+  },
+  "gauntlet": "15-40 yards, mean across available attempts per WR",
+  "training_labels": "Cell 36 temporal_soe, receiver mean within each target",
+  "holdout_labels": "Actual separation minus E7 trained on 2023-24, averaged by WR",
+  "primary": "T3 all eligible WR, MAE(Traditional) minus MAE(Base + both)",
+  "secondary": "Base + heading vs Traditional, Spearman gains, MAE vs zero",
+  "sensitivity": "T2 and matched WR with 20+ routes under both definitions",
+  "T2_exclude": [
+    "SCREEN",
+    "FLAT",
+    "WHEEL",
+    "ANGLE"
+  ],
+  "eligibility": "At least one eligible route for the target, no missing SOE filled",
+  "fit": "Median imputation, StandardScaler, precision-weighted Ridge",
+  "alpha": 10.0,
+  "validation_weight": "Equal per receiver",
+  "bootstrap": "Paired WR percentile 95% intervals, fixed predictions",
+  "draws": 10000,
+  "seed": 49,
+  "sklearn": "1.10.0"
+}
