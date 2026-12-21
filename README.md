@@ -1,4 +1,4 @@
-# Beyond the 40-yard dash
+## Beyond the 40-yard dash
 
 **Can the way a wide receiver runs the Gauntlet help forecast rookie separation?**
 
@@ -1063,8 +1063,10 @@ I would define a useful minimum change in error or ranking before looking at res
 
 file:///C:/Users/Bits%20solution/Desktop/nfl/Gauntlet_study.html
 <<<<<<< HEAD
-#   N F L - R o o k i e - P e r f o r m a n c e - P r e d i c t i o n - N F L - B i g - D a t a - B o w l - 2 0 2 7  
- #   N F L - R o o k i e - P e r f o r m a n c e - P r e d i c t i o n - N F L - B i g - D a t a - B o w l - 2 0 2 7  
+#   N F L - R o o k i e - P e r f o r m a n c e - P r e d i c t i o n - N F L - B i g - D a t a - B o w l - 2 0 2 7 
+ 
+ #   N F L - R o o k i e - P e r f o r m a n c e - P r e d i c t i o n - N F L - B i g - D a t a - B o w l - 2 0 2 7 
+ 
  
 =======
 >>>>>>> 24ab234bf7708e361cc9558146647d18a3401a67
